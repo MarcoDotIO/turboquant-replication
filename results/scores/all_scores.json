@@ -1,0 +1,49 @@
+{
+  "fp16": {
+    "2wikimqa": 27.38,
+    "gov_report": 23.7,
+    "hotpotqa": 36.51,
+    "multi_news": 20.34,
+    "multifieldqa_en": 49.95,
+    "narrativeqa": 18.3,
+    "qasper": 32.32,
+    "trec": 56.0,
+    "average": 33.06
+  },
+  "turboquant_4bit": {
+    "2wikimqa": 3.5,
+    "gov_report": 18.74,
+    "hotpotqa": 1.66,
+    "multi_news": 18.27,
+    "multifieldqa_en": 12.86,
+    "narrativeqa": 1.94,
+    "qasper": 3.78,
+    "trec": 1.5,
+    "average": 7.78
+  },
+  "turboquant_3bit": {
+    "2wikimqa": 1.41,
+    "gov_report": 16.47,
+    "hotpotqa": 0.83,
+    "multi_news": 16.74,
+    "multifieldqa_en": 8.69,
+    "narrativeqa": 2.08,
+    "qasper": 3.86,
+    "trec": 2.0,
+    "average": 6.51
+  },
+  "turboquant_2bit": {
+    "2wikimqa": 1.09,
+    "gov_report": 7.62,
+    "hotpotqa": 1.15,
+    "multi_news": 4.94,
+    "multifieldqa_en": 2.07,
+    "narrativeqa": 0.71,
+    "qasper": 1.81,
+    "trec": 1.0,
+    "average": 2.55
+  },
+  "hardware": "NVIDIA H100 NVL (96 GB HBM3)",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "benchmark": "LongBench (8 English tasks)"
+}

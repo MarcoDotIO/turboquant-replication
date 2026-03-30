@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.pt
+*.bin
+*.safetensors
+data/
+codebook_cache/
+results/predictions/
+results/nohup*.log
+results/quant_*.log
+results/experiment_log.txt
+.DS_Store
